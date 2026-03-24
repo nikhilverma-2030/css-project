@@ -1,0 +1,46 @@
+*{
+    /* margin:0%;
+    padding:0%; */
+    box-sizing: border-box;
+}
+
+html{
+    height: 100%;
+    width: 100%;
+    background-color:rgb(148, 191, 193);
+    border: 5px solid black;
+}
+.head{
+    color:darkblue;
+}
+#bglime{
+    background-color: aquamarine;
+}
+#red{
+    color: red;
+}
+p{
+    color: white;
+    font-size: 18px;
+}
+#para{
+    color: green;
+}
+#parag{
+    color: black;
+    font-size: 22px;
+}
+#tute{
+    background-color: yellow;
+    font-size:medium;
+}
+#google{
+    background-color: darkblue;
+    font-size: medium;
+}
+#li1{
+    color: darkblue;
+}
+#li2{
+    color: red;
+}
